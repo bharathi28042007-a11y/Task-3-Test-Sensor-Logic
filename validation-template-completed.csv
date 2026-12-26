@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input SAMPLE-0001,WITHIN_THRESHOLD,WITHIN_THRESHOLD,PASS,"Value 42 is less than threshold 60"
+T02,Missing value synthetic input,MISSING_DATA,MISSING_DATA,PASS,"Value is intentionally left blank"
+T03,Out of range SAMPLE-0004,OUT_OF_RANGE,OUT_OF_RANGE,PASS,"Value 87 is greater than threshold 48"
