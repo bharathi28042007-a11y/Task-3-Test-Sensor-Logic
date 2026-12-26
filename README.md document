@@ -1,0 +1,63 @@
+1. Project Overview
+
+This project is completed as part of the Embedded Systems Internship. The task focuses on testing sensor logic using a simulated sensor dataset.
+
+2. Objective
+
+The main objective is to identify missing sensor samples and out-of-range values by comparing sensor readings with their supplied thresholds.
+
+3. Input Files
+
+The project uses the following original input files:
+
+- Dataset Guide
+- Mock Input
+- Practice Data
+- Validation File
+
+The practice dataset contains 24 records and 6 fields.
+
+4. Sensor Data Fields
+
+The six fields are:
+
+- sample_id – Unique synthetic sample identifier.
+- timestamp – Date and time of the sample.
+- sensor – Sensor type.
+- value – Sensor reading.
+- threshold – Supplied comparison limit.
+- status – Sample status.
+
+5. Testing Method
+
+Three validation cases were considered:
+
+1. Normal input – Checks whether a reading is within the supplied threshold.
+2. Missing input – Checks whether an empty sensor value is identified.
+3. Out-of-range input – Checks whether a reading exceeds the supplied threshold.
+
+6. Testing Results
+
+The supplied practice dataset contains 24 records.
+
+- 11 records are within the supplied threshold.
+- 13 records exceed the supplied threshold.
+- A separate synthetic record was created to test missing-value handling.
+
+7. Validation
+
+Three validation cases were recorded with expected results, observed results and supporting evidence.
+
+The completed validation results are available in "validation-template-completed.csv".
+
+8. Assumptions and Limitations
+
+The supplied threshold is used as the comparison limit for each record.
+
+The supplied dataset does not provide independent minimum and maximum engineering limits for each sensor type. Therefore, this project does not claim to verify actual sensor safety limits.
+
+The missing-value example is synthetic and is clearly identified.
+
+9. Conclusion
+
+This task demonstrates basic sensor data validation, missing-value identification and out-of-range detection. It also provides documented test results and validation evidence for review.
