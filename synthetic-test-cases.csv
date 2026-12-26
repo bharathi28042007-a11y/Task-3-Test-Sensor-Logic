@@ -1,0 +1,2 @@
+test_id,sample_id,timestamp,sensor,value,threshold,status
+T02,SYNTHETIC-MISSING-001,2026-01-03T08:00:00Z,voltage,,60,open
